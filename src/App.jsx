@@ -1,3 +1,4 @@
+import NavbarMobile from './components/NavbarMobile'
 import Navbar from './components/Navbar'
 import Header from './components/Header'
 import Filosofia from './components/Filosofia'
@@ -54,6 +55,7 @@ const valoriSezioni = [
 function App() {
   return (
     <>
+      <NavbarMobile />
       <Navbar />
       <Header />
       <Filosofia />
