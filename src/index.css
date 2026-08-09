@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-heading: 'Prata', serif;
+  --font-body: 'Outfit', sans-serif;
+
+  --color-logo: #ece4d8;
+  --color-primary: #ebeae9;
+  --color-secondary: #674521;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-secondary);
+  background: var(--color-primary);
+}
+
+.stack {
+  perspective: 1400px;
+}
+
+.valore {
+  position: sticky;
+  top: 0;
+
+  animation: stack 0.7s cubic-bezier(0.12, 0.8, 0.2, 1) both;
+
+  transform-origin: center center;
+  transform-style: preserve-3d;
+
+  will-change: transform;
+}
+
+@keyframes stack {
+  0% {
+    transform: translate3d(0, 0, 0) rotateX(0deg) scale(1);
+  }
+
+  18% {
+    transform: translate3d(0, 110px, -220px) rotateX(8deg) scale(0.91);
+  }
+
+  45% {
+    transform: translate3d(0, 35px, -100px) rotateX(3deg) scale(0.96);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) rotateX(0deg) scale(1);
+  }
+}
