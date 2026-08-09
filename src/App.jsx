@@ -5,10 +5,11 @@ import Valori from './components/Valori'
 import Bottega from './components/Bottega'
 import Prodotti from './components/Prodotti'
 import Cassetta from './components/Cassetta'
+import Consegna from './components/Consegna'
 
 const valoriSezioni = [
   {
-    image: '/valori.JPG',
+    image: '/valori.webp',
     title: 'I Nostri Valori',
     text: (
       <>
@@ -22,7 +23,7 @@ const valoriSezioni = [
     ),
   },
   {
-    image: '/campo.JPG',
+    image: '/campo.webp',
     title: 'Dal Campo al Banco',
     text: (
       <>
@@ -34,7 +35,7 @@ const valoriSezioni = [
     ),
   },
   {
-    image: '/tavole.JPG',
+    image: '/tavole.webp',
     title: 'Radici laziali, tavole romane',
     text: (
       <>
@@ -71,6 +72,7 @@ function App() {
       <Bottega />
       <Prodotti />
       <Cassetta />
+      <Consegna />
       <div className="py-60 text-4xl font-bold">Ciao</div>
     </>
   )

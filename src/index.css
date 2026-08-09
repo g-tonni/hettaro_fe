@@ -49,3 +49,58 @@ body {
     transform: translate3d(0, 0, 0) rotateX(0deg) scale(1);
   }
 }
+
+/* CAROSELLO BOTTEGA */
+
+.bottega-swiper .swiper-button-next,
+.bottega-swiper .swiper-button-prev {
+  height: 40px !important;
+  width: 40px !important;
+  background: transparent !important;
+  color: rgba(232, 232, 232, 0.35) !important;
+  transition: all 0.4s ease-in-out !important;
+  z-index: 20 !important;
+}
+
+.bottega-swiper .swiper-button-prev {
+  left: 0 !important;
+  justify-content: flex-start !important;
+  padding: 7px 0 !important;
+}
+
+.bottega-swiper .swiper-button-next {
+  right: 0 !important;
+  justify-content: flex-end !important;
+  padding: 7px 0 !important;
+}
+
+.bottega-swiper:hover .swiper-button-next,
+.bottega-swiper:hover .swiper-button-prev {
+  color: rgba(232, 232, 232, 0.85) !important;
+}
+
+.bottega-swiper .swiper-button-next::after,
+.bottega-swiper .swiper-button-prev::after {
+  font-size: 10px !important;
+  font-weight: bold;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.bottega-swiper .swiper-pagination-bullet {
+  background: #e8e8e8 !important;
+  opacity: 0.6;
+}
+
+.bottega-swiper .swiper-pagination-bullet-active {
+  background: #e8e8e8 !important;
+  opacity: 1;
+  width: 6px !important;
+  border-radius: 5px !important;
+}
+
+@media (max-width: 768px) {
+  .bottega-swiper .swiper-button-next,
+  .bottega-swiper .swiper-button-prev {
+    display: none !important;
+  }
+}

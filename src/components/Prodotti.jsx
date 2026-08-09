@@ -2,35 +2,35 @@ import ProdottiCard from './ProdottiCard'
 
 const listaProdotti = [
   {
-    image: '/secco.JPG',
+    image: '/secco.webp',
     title: 'Il Secco',
   },
   {
-    image: '/formaggi.JPG',
+    image: '/formaggi.webp',
     title: 'Formaggi freschi',
   },
   {
-    image: '/affettati.JPG',
+    image: '/affettati.webp',
     title: 'Carne e Affettati',
   },
   {
-    image: '/frutta.JPG',
+    image: '/frutta.webp',
     title: 'Frutta e Verdura',
   },
   {
-    image: '/frutta-secca.JPG',
+    image: '/frutta-secca.webp',
     title: 'Frutta Secca',
   },
   {
-    image: '/creme.JPG',
+    image: '/creme.webp',
     title: 'Le Creme',
   },
   {
-    image: '/bevande.JPG',
+    image: '/bevande.webp',
     title: 'Le Bevande',
   },
   {
-    image: '/pronto.JPG',
+    image: '/pronto.webp',
     title: 'Il Pronto',
   },
 ]

@@ -2,7 +2,7 @@ function Header() {
   return (
     <div className="h-screen w-full overflow-hidden relative">
       <img
-        src="/header-img.JPG"
+        src="/header-img.webp"
         alt="Immagine di sfondo"
         className="w-full h-full object-cover object-center"
       />
